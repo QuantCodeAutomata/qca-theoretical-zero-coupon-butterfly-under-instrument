@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Raw market data fetched from APIs (never commit exploratory API dumps)
+*.json
+/tmp/
+
+# Keep data/ parquet files that are project deliverables
+# but ignore any raw CSV/JSON dumps accidentally placed here
+data/*.csv
+data/*.json
+
+# MLflow / Optuna artefacts
+mlruns/
+optuna.db
+
+# Coverage
+.coverage
+htmlcov/
